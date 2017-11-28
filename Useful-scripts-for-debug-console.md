@@ -4,13 +4,13 @@ membersPool pushBackUnique (getPlayerUID player); publicVariable "membersPool";
 Slowhand = player; publicVariable "Slowhand";
 ```
 
-Teleport player to the observer camera position2D(local)
+Teleport player to the spectator camera position2D(local)
 ```
 _coords = positionCameraToWorld [0,0,0];
 _coords deleteAt 2;
 player setpos _coords;
 ```
-Delete vehicles, units in `_radius` of observer camera(local)
+Delete vehicles, units in `_radius` of spectator camera(local)
 ```
 [] spawn {
 	_coords = positionCameraToWorld [0,0,0];
