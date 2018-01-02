@@ -1,5 +1,12 @@
 Work in progress..
 
+# Multiplayer notes
+By default mission will load previous session unless differently specificated in mission parameters
+
+Select the mission, at role selection page there is a button named **parameters** where you can change:
+- Fresh start: turn it on to start a new campaign
+- Membership: turn it"off to disable membership rules
+- Switch Commander: turn it on to allow switching commander every 15 min based on rank.
 
 ***
 
