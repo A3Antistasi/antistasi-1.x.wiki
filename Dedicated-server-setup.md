@@ -8,6 +8,12 @@ Select the mission, at role selection page there is a button named **parameters*
 - Membership: turn it"off to disable membership rules
 - Switch Commander: turn it on to allow switching commander every 15 min based on rank.
 
+**Make permanent memberlist**:
+
+Create this file on the server: \Arma3\A3Antistasi\memberlist.txt
+
+fill it with steam ids of players separated by warping
+
 ***
 
 # Mods
