@@ -73,3 +73,23 @@ Gather performance info from server and all clients(excluding self) to RPT (loca
 }
 remoteExec ["call", 0];
 ```
+Monitor Headlessclient FPS and quantity of AI assigned (change the counter and the sleep to adapt to your need)
+```
+{     
+ workerAnnounce =  [] spawn {  
+  private _counter = 200; 
+  while {_counter > 0} do {  
+   { 
+    [[remoteExecutedOwner, _counter],   
+     {   
+      [format["Worker:%1, FPS:%2, units:%3, counter:%4", clientOwner, diag_fps, {local _x}count allUnits, _this select 1]] remoteExec ["systemchat", 0];     
+     }   
+    ] remoteExec ["call", _x];     
+   }forEach workerArray; 
+   sleep 60; 
+   _counter = _counter - 1; 
+  };  
+ } 
+}     
+remoteExec ["call", 2];
+```
