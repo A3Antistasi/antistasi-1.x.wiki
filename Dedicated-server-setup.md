@@ -7,6 +7,9 @@ Select the mission, at role selection page there is a button named **parameters*
 - Fresh start: turn it on to start a new campaign
 - Membership: turn it"off to disable membership rules
 - Switch Commander: turn it on to allow switching commander every 15 min based on rank.
+- Enable teamkill punishment (it will send the aggressor to the sea for 60 seconds.
+- Import a save from Persistent Save to Inidibi2
+- Import a inidibi2 save to Persistent Save.
 
 **Make permanent memberlist**:
 
@@ -16,36 +19,59 @@ fill it with steam ids of players separated by warping
 
 ***
 
-# Mods
+# Custom difficulty
 
-## Edit parameters (ACE and others)
+## Edit **config.cfg** and add:
 _by Alex-Triada_
-Edit **config.cfg**
+
 forcedDifficulty = "Custom";
-// MISSIONS CYCLE
-class Missions
+missionWhitelist[] = {}; //here you can add the name of Antistasi mission .pbo (example: Antistasi_1_7_19B7.pbo) to make the only mission to be selected.
+
+## Edit **arma3.ArmA3Profile**
 {
-	
-	class Antistasi
+	defaultPreset="custom";
+	class CustomDifficulty
 	{
-		template = "Antistasi.Altis";
-		difficulty = "Custom"; // "Recruit", "Regular", "Veteran", "Mercenary"
-			class Params
-			{
-				// Настройки миссии
-				AS_param_onlyPermanentMembers = 0;
-				AS_param_tkPenalty = 1;
-				ace_map_BFT_ShowPlayerNames = 0;
-				ace_medical_increaseTrainingInLocations = 1;
-				ace_microdagr_mapDataAvailable = 1;
-				ace_repair_repairDamageThreshold_engineer = 0.5;
-				ace_medical_medicSetting_basicEpi = 1;
-			};
+		class Options
+		{
+			reducedDamage=0;
+			groupIndicators=1;
+			friendlyTags=0;
+			enemyTags=0;
+			detectedMines=0;
+			commands=0;
+			waypoints=0;
+			weaponInfo=1;
+			stanceIndicator=1;
+			staminaBar=1;
+			weaponCrosshair=0;
+			visionAid=0;
+			squadRadar=0;
+			thirdPersonView=1;
+			cameraShake=1;
+			scoreTable=0;
+			deathMessages=1;
+			vonID=0;
+			mapContent=0;
+			autoReport=0;
+			multipleSaves=0;
+		};
+		aiLevelPreset=3;
+	};
+	class CustomAILevel
+	{
+		skillFriendly=1;
+		skillEnemy=1;
+		precisionFriendly=0.60000002;
+		precisionEnemy=0.60000002;
 	};
 };
 
-missionWhitelist[] = {Antistasi.Altis};
+## Setup ACE 
 
+Before press "continue" when you see the map preview, hit Addons Options bottom left, so you can set them as you like
+
+During the game, escape, config, addons options and you can change them there too, however, changing during the mission require some knowledge on possible major changes like ACE medical system.
 
 ## Syncronize TFAR fequencies
 _by Alex-Triada_
