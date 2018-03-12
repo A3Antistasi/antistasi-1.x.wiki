@@ -11,7 +11,7 @@ Select the mission, at role selection page there is a button named **parameters*
 - Import a save from Persistent Save to Inidibi2
 - Import a inidibi2 save to Persistent Save.
 
-Some of theese parameters can be forced by default, some paragraph below you can find how to do it.
+Some of theese parameters can be forced by default, some paragraphs below you can find how to do it.
 
 ## Make permanent memberlist
 
