@@ -19,9 +19,7 @@ fill it with steam ids of players separated by warping
 
 ***
 
-# Custom difficulty
-
-## Edit **config.cfg** and add:
+## Edit **config.cfg** to force default parameters and difficulty
 _by Alex-Triada_
 
         
@@ -42,8 +40,10 @@ _by Alex-Triada_
 		     };
      };
 
-forcedDifficulty = "Custom";
-missionWhitelist[] = {}; //here you can add the name of Antistasi mission .pbo (example: Antistasi_1_7_19B7.pbo) to make the only mission to be selected.
+if you don't want to force parameters you can simply use theese lines
+     
+     forcedDifficulty = "Custom";
+     missionWhitelist[] = {}; //here you can add the name of Antistasi mission .pbo (example: Antistasi_1_7_19B7.pbo) to make the only mission to be selected.
 
 ## Edit **arma3.ArmA3Profile**
      {
