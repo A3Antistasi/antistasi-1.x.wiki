@@ -46,7 +46,7 @@ forcedDifficulty = "Custom";
 missionWhitelist[] = {}; //here you can add the name of Antistasi mission .pbo (example: Antistasi_1_7_19B7.pbo) to make the only mission to be selected.
 
 ## Edit **arma3.ArmA3Profile**
-{
+     {
 	defaultPreset="custom";
 	class CustomDifficulty
 	{
@@ -83,7 +83,7 @@ missionWhitelist[] = {}; //here you can add the name of Antistasi mission .pbo (
 		precisionFriendly=0.60000002;
 		precisionEnemy=0.60000002;
 	};
-};
+     };
 
 ## Setup ACE 
 
