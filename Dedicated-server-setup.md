@@ -24,6 +24,24 @@ fill it with steam ids of players separated by warping
 ## Edit **config.cfg** and add:
 _by Alex-Triada_
 
+        
+     class Antistasi
+     {
+	     template = "Antistasi.Altis";  //  <-- name this as the .pbo name, remember to update this when you update version!
+	     difficulty = "Custom"; // "Recruit", "Regular", "Veteran", "Mercenary"
+		     class Params
+		     {
+			     // Настройки миссии
+			     AS_enableSwitchComm = 0; //1 = commander change every 15 min
+                             AS_enableServerMember = 1; //0 = membership disabled
+                             AS_param_tkPenalty = 0; //1 = for pubblic server, the teamkiller go to the ocean for 1 min, it prevent the guy to loot your stuff. enable only if really needed.
+                             AS_param_onlyPermanentMembers = 1; //Only permanent members are allowed to be commander at start
+			     AS_enableVCOM = 0; //1 to enable, strongly not reccomended.
+                             AS_autosave = 0; //1 = autosave enabled, every hour it auto-persistent save
+                             
+		     };
+     };
+
 forcedDifficulty = "Custom";
 missionWhitelist[] = {}; //here you can add the name of Antistasi mission .pbo (example: Antistasi_1_7_19B7.pbo) to make the only mission to be selected.
 
