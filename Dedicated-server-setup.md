@@ -11,11 +11,17 @@ Select the mission, at role selection page there is a button named **parameters*
 - Import a save from Persistent Save to Inidibi2
 - Import a inidibi2 save to Persistent Save.
 
-**Make permanent memberlist**:
+## Make permanent memberlist
 
 Create this file on the server: \Arma3\A3Antistasi\memberlist.txt
 
-fill it with steam ids of players separated by warping
+fill it with steam ids of players separated by warping, this is an example of the .txt file
+
+     76561198005296652
+     76561198005296652
+     76561198005296652
+     76561198005296652
+
 
 ***
 
