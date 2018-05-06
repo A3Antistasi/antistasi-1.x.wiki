@@ -1,7 +1,7 @@
 # Git CommandLine-Interface
-This document will try to explain basic git command line that every contributor should use.
+## This document will try to explain basic git command line that every contributor should use.
 
-## Log (understand where you are in git tree)
+### Log (understand where you are in git tree)
 Press q to quit the log viewer.
 Basic logging of previous commits 
 `git log`
@@ -13,7 +13,7 @@ For current branch
 For all branches
 `git log --graph --pretty=tformat:'%Cred%h%Creset -%C(cyan)%d %Creset%s %Cgreen(%an %cr)%Creset' --abbrev-commit --date=relative --all`
 
-## Checkout (mooving)
+### Checkout (mooving)
 Create branch (create branch from where you are, so be sure to be on a fresh develop to be update to date)
 `git checkout -b branchname`
 
@@ -30,7 +30,7 @@ or
 restore folder/ini.sqf from master version (it copy/paste/replace basically)
 `git checkout master -- Folder/init.sqf`
 
-## Add (stage changes)
+### Add (stage changes)
 Stage the current modification of files. (select files for next commit)
 Add everything
 `git add .`
@@ -38,13 +38,13 @@ or
 Add one folder or file
 `git add fodler/init.sqf`
 
-## Status
+### Status
 `git status`
 
-## Commit
+### Commit
 `git commit -m "your commit message"`
 
-## Rebase (rewriting history)
+### Rebase (rewriting history)
 To rebase from develop branch
 `git fetch --all`
 `git rebase origin/develop`
