@@ -1,6 +1,18 @@
 # Git CommandLine-Interface
 This document will try to explain basic git command line that every contributor should use.
 
+## Log (understand where you are in git tree)
+Press q to quit the log viewer.
+Basic logging of previous commits 
+`git log`
+
+Enhanced tree viewer
+For current branch 
+`git log --graph --pretty=tformat:'%Cred%h%Creset -%C(cyan)%d %Creset%s %Cgreen(%an %cr)%Creset' --abbrev-commit --date=relative`
+
+For all branches
+`git log --graph --pretty=tformat:'%Cred%h%Creset -%C(cyan)%d %Creset%s %Cgreen(%an %cr)%Creset' --abbrev-commit --date=relative --all`
+
 ## Checkout (mooving)
 Create branch (create branch from where you are, so be sure to be on a fresh develop to be update to date)
 `git checkout -b branchname`
@@ -40,3 +52,8 @@ To rebase from develop branch
 Fix conflicts if needed, once rebase is done you HAVE to re-do your testings as your modification are now based on a newer version of develop.
 Also as you have rewritten history you will have to force push your branche, so make sure that it works or you might loose some work !
 I recommend you to often rebase in order to stay update and avoid conflicts as much as possible.
+
+Rebase can also be used interactivly in order to squash your commits together
+`git rebase HEAD~10 -i`
+
+This will popup 
