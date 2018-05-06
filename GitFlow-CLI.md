@@ -1,5 +1,5 @@
 # Git CommandLine-Interface
-## This document will try to explain basic git command line that every contributor should use.
+_This document will try to explain basic git command line that every contributor should use._
 
 ## Log (understand where you are in git tree)
 Press q to quit the log viewer.
