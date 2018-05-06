@@ -1,7 +1,7 @@
 # Git CommandLine-Interface
 ## This document will try to explain basic git command line that every contributor should use.
 
-### Log (understand where you are in git tree)
+## Log (understand where you are in git tree)
 Press q to quit the log viewer.
 Basic logging of previous commits 
 `git log`
