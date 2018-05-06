@@ -3,14 +3,16 @@ _This document will try to explain basic git command line that every contributor
 
 ## Log (understand where you are in git tree)
 Press q to quit the log viewer.
-Basic logging of previous commits 
+Basic logging of previous commits :
 `git log`
 
-Enhanced tree viewer
-For current branch 
+Enhanced tree viewer :
+For current branch =
+
 `git log --graph --pretty=tformat:'%Cred%h%Creset -%C(cyan)%d %Creset%s %Cgreen(%an %cr)%Creset' --abbrev-commit --date=relative`
 
-For all branches
+For all branches =
+
 `git log --graph --pretty=tformat:'%Cred%h%Creset -%C(cyan)%d %Creset%s %Cgreen(%an %cr)%Creset' --abbrev-commit --date=relative --all`
 
 ### Checkout (mooving)
