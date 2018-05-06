@@ -7,12 +7,11 @@ Basic logging of previous commits :
 `git log`
 
 Enhanced tree viewer :
-For current branch =
 
+For current branch =
 `git log --graph --pretty=tformat:'%Cred%h%Creset -%C(cyan)%d %Creset%s %Cgreen(%an %cr)%Creset' --abbrev-commit --date=relative`
 
 For all branches =
-
 `git log --graph --pretty=tformat:'%Cred%h%Creset -%C(cyan)%d %Creset%s %Cgreen(%an %cr)%Creset' --abbrev-commit --date=relative --all`
 
 ### Checkout (mooving)
