@@ -15,6 +15,11 @@ Some of theese parameters can be forced by default, some paragraphs below you ca
 
 ## Make permanent memberlist
 
+Make your server with (some server host don't let you edit this line, instead you can flag the option somewhere)
+
+     allowedFilePatching = 1;
+
+
 Create this file on the server: \Arma3\A3Antistasi\memberlist.txt
 
 fill it with steam ids of players separated by warping, this is an example of the .txt file
