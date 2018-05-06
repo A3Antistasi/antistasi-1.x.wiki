@@ -42,7 +42,7 @@ Add one folder or file
 `git status`
 
 ## Commit
-`git commit -m "your commit message"
+`git commit -m "your commit message"`
 
 ## Rebase (rewriting history)
 To rebase from develop branch
