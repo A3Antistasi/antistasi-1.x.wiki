@@ -46,9 +46,9 @@ Add one folder or file
 `git commit -m "your commit message"`
 
 ### Rebase (rewriting history)
-When you are working on the same branch as another dev always use
 `git pull --rebase`
-This if avoid these unwanted `merge branchname into branchname`
+
+This if avoid these unwanted `merge branchname into branchname` so when you are working on the same branch as another dev most of the time you will use this `--rebase` option on pull
 
 To rebase from develop branch
 `git fetch --all`
@@ -59,6 +59,7 @@ Also as you have rewritten history you will have to force push your branche, so 
 I recommend you to often rebase in order to stay update and avoid conflicts as much as possible.
 
 Rebase can also be used interactivly in order to squash your commits together
+
 `git rebase HEAD~10 -i`
 
 This will popup ... to be continued
