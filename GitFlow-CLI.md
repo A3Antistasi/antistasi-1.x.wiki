@@ -34,14 +34,17 @@ restore from last commit every file
 `git checkout .`
 
 restore folder/ini.sqf from master version (it copy/paste/replace basically)
+
 `git checkout master -- Folder/init.sqf`
 
 ### Add (stage changes)
 Stage the current modification of files. (select files for next commit)
 Add everything
+
 `git add .`
-or 
+
 Add one folder or file
+
 `git add fodler/init.sqf`
 
 ### Status
