@@ -16,18 +16,23 @@ For all branches =
 
 ### Checkout (mooving)
 Create branch (create branch from where you are, so be sure to be on a fresh develop to be update to date)
+
 `git checkout -b branchname`
 
 Change branch
+
 `git checkout branchname`
+
 
 You can also checkout a specific folder or file from a specific branch.
 To restore from last commit (aka you worked but don't commited and want to reset the file)
 `git checkout -- Folder/file`
-or
+
+
 restore from last commit every file
+
 `git checkout .`
-or
+
 restore folder/ini.sqf from master version (it copy/paste/replace basically)
 `git checkout master -- Folder/init.sqf`
 
