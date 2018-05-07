@@ -51,6 +51,7 @@ Add one folder or file
 This avoid these unwanted `merge branchname into branchname` so when you are working on the same branch as another dev most of the time you will use this `--rebase` option on pull
 
 To rebase from develop branch (basically getting your branch up to date)
+
 `git fetch --all`
 `git rebase origin/develop`
 
